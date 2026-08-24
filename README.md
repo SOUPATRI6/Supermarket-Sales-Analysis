@@ -61,7 +61,3 @@ This project helped me practice data analysis using **Pandas and NumPy**, along 
 
 B.Tech — Computer Science and Engineering
 Siliguri Institute of Technology
-
-
-B.Tech — Computer Science and Engineering
-Siliguri Institute of Technology
