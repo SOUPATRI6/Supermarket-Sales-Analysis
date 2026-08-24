@@ -59,5 +59,5 @@ This project helped me practice data analysis using **Pandas and NumPy**, along 
 
 **Soupatri Maitra**
 
-B.Tech — Computer Science and Engineering
+B.Tech — Computer Science and Engineering, 
 Siliguri Institute of Technology
